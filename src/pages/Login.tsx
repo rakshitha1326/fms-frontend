@@ -94,7 +94,7 @@ const Login: React.FC = () => {
           elevation={6}
           sx={{
             width: 430,
-            p: 4,
+            p: 2,
             borderRadius: 3,
           }}
         >
