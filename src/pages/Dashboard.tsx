@@ -1,3 +1,4 @@
+import { useNavigate } from "react-router-dom";
 import ChangePasswordDialog from "../components/ChangePasswordDialog";
 import React, { useState } from "react";
 import {
@@ -32,6 +33,8 @@ const drawerWidth = 240;
 
 const Dashboard: React.FC = () => {
   // Hamburger Menu State
+  const navigate = useNavigate();
+
   const [anchorEl, setAnchorEl] = useState<null | HTMLElement>(null);
   const [changePasswordOpen, setChangePasswordOpen] = useState(false);
   const open = Boolean(anchorEl);
@@ -56,10 +59,9 @@ const Dashboard: React.FC = () => {
 
   const handleLogout = () => {
     handleClose();
-    alert("Logout Clicked");
-    // Later:
-    // navigate("/");
-  };
+
+    navigate("/");
+};
 
   return (
     <Box sx={{ display: "flex" }}>
